@@ -1,5 +1,5 @@
 Welcome to the C3p- wiki!
-All information on this wiki belongs to the `_**P3P Corporation Networks Worldwide**_
+All information on this wiki belongs to the `_**P3P Corporation/Networks Worldwide**_
      
              _`**P3P©**`_
 
